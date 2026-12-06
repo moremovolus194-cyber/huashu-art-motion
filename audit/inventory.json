@@ -1,0 +1,615 @@
+{
+  "base_commit": "8a0d7d72ca65fcce6f8ba82c4a6c8dfe35b8422c",
+  "git_tree": "7ca1ca96927cb86e689cf0e7cfe8f99bd836d128",
+  "scope": "All tracked Markdown/MDX/MDC files and .cursorrules; initial filename inventory, not statement-level classification.",
+  "total_files": 101,
+  "total_bytes": 690911,
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 15673,
+      "blob_sha": "9403eedcdd5635576fcc821f7feb3e022dc9ca30",
+      "category": "public_or_other"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 2209,
+      "blob_sha": "4cf71c00a98f54dea72a0cbc5ad44b556d2dce3d",
+      "category": "public_or_other"
+    },
+    {
+      "path": "README.en.md",
+      "bytes": 19397,
+      "blob_sha": "cc7256b605dcfbabc391f36c1a87012f729998a9",
+      "category": "public_or_other"
+    },
+    {
+      "path": "README.md",
+      "bytes": 19153,
+      "blob_sha": "dd4c850be3822567ee5445963bb59ee039dcfa17",
+      "category": "public_or_other"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 24220,
+      "blob_sha": "73f2248675f92a2b1928fa0d35e8369a3ea2292a",
+      "category": "root_skill"
+    },
+    {
+      "path": "assets/showcase/clawd-clips.md",
+      "bytes": 1703,
+      "blob_sha": "056af58ced26610a25c4a45443132fb06a3fe0a1",
+      "category": "public_or_other"
+    },
+    {
+      "path": "assets/showcase/mario-clips.md",
+      "bytes": 1112,
+      "blob_sha": "b7f7df7fce8f9a29bf2f2265c1fff6eab977a095",
+      "category": "public_or_other"
+    },
+    {
+      "path": "references/01-拆解.md",
+      "bytes": 4692,
+      "blob_sha": "0133872dddf70e4a428a1e567455aba233a9e6ad",
+      "category": "reference"
+    },
+    {
+      "path": "references/02-机制.md",
+      "bytes": 5087,
+      "blob_sha": "316567657b107b1af2dffbb91e88ec9d7acce5a4",
+      "category": "reference"
+    },
+    {
+      "path": "references/03-一帧先行四条路线.md",
+      "bytes": 4671,
+      "blob_sha": "e459acd1fc7647d9f8e03cd64c99bca81c932c1f",
+      "category": "reference"
+    },
+    {
+      "path": "references/04-纯代码绘制.md",
+      "bytes": 11302,
+      "blob_sha": "832d59eddb107a1197c6ac27a62f962a11ddc8c0",
+      "category": "reference"
+    },
+    {
+      "path": "references/05-节奏与配乐.md",
+      "bytes": 1495,
+      "blob_sha": "27b893f68b791fba84de07ef069dd41243e40be8",
+      "category": "reference"
+    },
+    {
+      "path": "references/06-口播驱动的艺术短片.md",
+      "bytes": 2786,
+      "blob_sha": "d575b989ab3cb7aa42618316120945ad984bbc2b",
+      "category": "reference"
+    },
+    {
+      "path": "references/07-正面经验.md",
+      "bytes": 21682,
+      "blob_sha": "8740be767957e0db7a64fb46b4a3c1e957e9cc3a",
+      "category": "reference"
+    },
+    {
+      "path": "references/08-风格作者规范.md",
+      "bytes": 5711,
+      "blob_sha": "88a1f31b770b4e3165e2d930aff99313510e0354",
+      "category": "reference"
+    },
+    {
+      "path": "references/09-视频动画语法.md",
+      "bytes": 54763,
+      "blob_sha": "0ecd580c1667a0ad6cbf2bec97d3b28230a76257",
+      "category": "reference"
+    },
+    {
+      "path": "references/10-角色.md",
+      "bytes": 3819,
+      "blob_sha": "f6bd1a94d8ce2723f181c759866319f174819cf5",
+      "category": "reference"
+    },
+    {
+      "path": "references/11-长卷穿越片.md",
+      "bytes": 4250,
+      "blob_sha": "f1c22d0dab835a874e9fc89df2e2d304a454546a",
+      "category": "reference"
+    },
+    {
+      "path": "references/12-口播整片与经验回流.md",
+      "bytes": 2224,
+      "blob_sha": "0ad71ec640a57f6e1934fe68b087f46f40aa605e",
+      "category": "reference"
+    },
+    {
+      "path": "references/13-口播与语音复刻.md",
+      "bytes": 587,
+      "blob_sha": "56fc1521502ca3f9e13d4609f00c9a0d2dc13042",
+      "category": "reference"
+    },
+    {
+      "path": "references/15-跨场景风格提炼.md",
+      "bytes": 4996,
+      "blob_sha": "0d5b0cb60beeb3929fc7133b0922b8378daab5be",
+      "category": "reference"
+    },
+    {
+      "path": "references/16-风格演示95分协议.md",
+      "bytes": 8981,
+      "blob_sha": "1dffc895f5924d0e96099fd79e02172ebe72e25e",
+      "category": "reference"
+    },
+    {
+      "path": "references/about-author.md",
+      "bytes": 9941,
+      "blob_sha": "171ab35fc0ae4c8aa42248416168106b8892c71c",
+      "category": "reference"
+    },
+    {
+      "path": "references/capabilities.md",
+      "bytes": 7346,
+      "blob_sha": "35a8872afe414d6dc5ed456600251487ffba3731",
+      "category": "reference"
+    },
+    {
+      "path": "references/compatibility.md",
+      "bytes": 3011,
+      "blob_sha": "9d0d9e3268b549285e14838d24c505d2af1a0302",
+      "category": "reference"
+    },
+    {
+      "path": "references/images.md",
+      "bytes": 5788,
+      "blob_sha": "78fbb82b06b696752b0a4ba6bb2f7238e5dcff72",
+      "category": "reference"
+    },
+    {
+      "path": "references/voice-model-review.md",
+      "bytes": 2084,
+      "blob_sha": "01a3dc174cb7aedb2b0a600a3472f93e35118238",
+      "category": "reference"
+    },
+    {
+      "path": "references/动画语法/t1_3b1b.md",
+      "bytes": 14138,
+      "blob_sha": "9d65e7586641c3b4ce929aa99078d37bea43c9e1",
+      "category": "animation_grammar"
+    },
+    {
+      "path": "references/动画语法/t2_keynote_ui.md",
+      "bytes": 14824,
+      "blob_sha": "d923fd02db4ae0d8de50f6c20a7cd353746bd8ca",
+      "category": "animation_grammar"
+    },
+    {
+      "path": "references/动画语法/t3_finance_chart.md",
+      "bytes": 13534,
+      "blob_sha": "e340c36a81af2721bbd1799330416dd42237ad18",
+      "category": "animation_grammar"
+    },
+    {
+      "path": "references/动画语法/y1_kurzgesagt.md",
+      "bytes": 17571,
+      "blob_sha": "facfc8228b10cca1c4cb24b3c412de578db04a17",
+      "category": "animation_grammar"
+    },
+    {
+      "path": "references/动画语法/y2_vox.md",
+      "bytes": 16708,
+      "blob_sha": "ffcdb0c8a7047452aa4289263c43bebd4787a726",
+      "category": "animation_grammar"
+    },
+    {
+      "path": "references/动画语法/y3_whiteboard.md",
+      "bytes": 15286,
+      "blob_sha": "1ceef5f8176276b57e434e1c3a85f487d09357d4",
+      "category": "animation_grammar"
+    },
+    {
+      "path": "references/动画语法/y4_storytime.md",
+      "bytes": 18371,
+      "blob_sha": "6e99470145c510ceee4f28b4cba96474345d082b",
+      "category": "animation_grammar"
+    },
+    {
+      "path": "references/动画语法/y5_kinetic_type.md",
+      "bytes": 17165,
+      "blob_sha": "5583e154912cfd3d07bd37bd8e8439ce239adc93",
+      "category": "animation_grammar"
+    },
+    {
+      "path": "references/动画语法/y6_presenter_explainer.md",
+      "bytes": 1899,
+      "blob_sha": "94a88fcbc122bec2d8abf0daa553394ec683c7bc",
+      "category": "animation_grammar"
+    },
+    {
+      "path": "references/口播API.md",
+      "bytes": 5603,
+      "blob_sha": "c3177bd8c791495c02e9de8ad10e29375b439d7e",
+      "category": "reference"
+    },
+    {
+      "path": "references/色板.md",
+      "bytes": 3422,
+      "blob_sha": "78e7759a5c67d38c39b76ee8c2837d4cf844f202",
+      "category": "reference"
+    },
+    {
+      "path": "references/角色精细度.md",
+      "bytes": 5338,
+      "blob_sha": "8a7222d074c6582e9d943ef99739481cedd01e4a",
+      "category": "reference"
+    },
+    {
+      "path": "references/镜头表模板.md",
+      "bytes": 9530,
+      "blob_sha": "e0e565b817ac5c75ad97fc5aba222216981fae37",
+      "category": "reference"
+    },
+    {
+      "path": "references/镜头语言.md",
+      "bytes": 10583,
+      "blob_sha": "8d6d7e7ccd5cc8106bc0e683c8e9d4f19095416d",
+      "category": "reference"
+    },
+    {
+      "path": "references/风格配方/01_cave.md",
+      "bytes": 7125,
+      "blob_sha": "281849af2ec23f0dfe9379bd4382c479602be848",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/02_egypt.md",
+      "bytes": 8952,
+      "blob_sha": "0816d71077f573a2194c75abbc738bfee336d84a",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/03_greek.md",
+      "bytes": 8933,
+      "blob_sha": "a4b3e6c7fd1ec88d5c2c28da1b80cc5b9539982a",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/04_roman.md",
+      "bytes": 12334,
+      "blob_sha": "7131869ee44abd191680a23d4e6b6f70a57b7a47",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/05_gothic.md",
+      "bytes": 4211,
+      "blob_sha": "0ed79e239d6edf7da7e1fd8259149ed5c1971f25",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/06_renaissance.md",
+      "bytes": 4144,
+      "blob_sha": "8405bcd6bea31e56be7dc6929cf402c25bceae9a",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/08_impressionism.md",
+      "bytes": 4210,
+      "blob_sha": "a2593e5103152fe2af2dac0f10f28e9b80acaa9a",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/09_postimp.md",
+      "bytes": 1507,
+      "blob_sha": "50d7c8d8711fd19c46cd101742d36fc071f92457",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/10_nouveau.md",
+      "bytes": 5103,
+      "blob_sha": "71ac0d6a18dc0f248821e7e749c450c1fafd7795",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/11_cubism.md",
+      "bytes": 5405,
+      "blob_sha": "40a647b8cc1a2980517fb9bea319f8166f47f2d4",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/12_bauhaus.md",
+      "bytes": 4435,
+      "blob_sha": "cbc2298776594978409e539b321d1ee35f08a667",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/13_pop.md",
+      "bytes": 4293,
+      "blob_sha": "a940e8512e82383be22f0605f3950adbfa378a72",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/14_8bit.md",
+      "bytes": 2831,
+      "blob_sha": "042c11185a9d4007572ff0a0b4a3ef83364de95e",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/15_raytrace.md",
+      "bytes": 3206,
+      "blob_sha": "2a1638c282defbd8c089ee382d553b143c8d28a5",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/16_2026.md",
+      "bytes": 5808,
+      "blob_sha": "e092f569a849dc774fd7cd37d4e8a96f2f6ac3b4",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/17_ink.md",
+      "bytes": 4442,
+      "blob_sha": "6a8e4c4188211cb16c0a71205f42cf08250f994b",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/18_klimt.md",
+      "bytes": 2845,
+      "blob_sha": "29178ca219f622ea7cbf06db0b29f8d768397d50",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/19_munch.md",
+      "bytes": 2838,
+      "blob_sha": "09111285f852c039616afdf081c46fc8b6e71faa",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/20_dunhuang.md",
+      "bytes": 3072,
+      "blob_sha": "cd301f2fab6d9b817daeddee9cde9ea8a708584d",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/21_kusama.md",
+      "bytes": 2268,
+      "blob_sha": "b95a193aa1b64e88e6631bc444420a892c4d9454",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/22_constructivism.md",
+      "bytes": 3959,
+      "blob_sha": "ea5e95da0a2d2f35a450ed5670501bf81fbf963b",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/23_dali.md",
+      "bytes": 3479,
+      "blob_sha": "4b4a54a86479e30c6f8d85fca80e55a04961f0af",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/24_hopper.md",
+      "bytes": 2865,
+      "blob_sha": "b48b743d9a5dd73c948a9e15b83e0ac7c19eb605",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/25_ghibli.md",
+      "bytes": 6769,
+      "blob_sha": "b7af3b709818dbfd24c1e887a857714d4246d209",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/26_vaporwave.md",
+      "bytes": 3140,
+      "blob_sha": "1087ae6cf953930c875229296c5f28a31bf6bfd0",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/27_kirby.md",
+      "bytes": 3396,
+      "blob_sha": "d213d6e2eadb60dad124a8ed8e5cab299daf88c6",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/28_monet.md",
+      "bytes": 2837,
+      "blob_sha": "cef93afef28257b46fadf2963b672ca180cea615",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/29_seurat.md",
+      "bytes": 2963,
+      "blob_sha": "5b5cf9405b6f1967379fcd07c1e979021bf59ec4",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/30_matisse.md",
+      "bytes": 2509,
+      "blob_sha": "2f9ada95b11f46fe98cacbe4970c5e93c74d0ea7",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/31_haring.md",
+      "bytes": 1994,
+      "blob_sha": "147e6969b8c1a93139b9c64e41f99ed60f0df005",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/32_rembrandt.md",
+      "bytes": 2900,
+      "blob_sha": "80793558e729c97b7290f733a01ab6287e78345c",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/33_rubberhose.md",
+      "bytes": 2483,
+      "blob_sha": "a2e4c90725a2ff06e221b8aedeb9cb1c85dc044d",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/34_shadowpuppet.md",
+      "bytes": 3133,
+      "blob_sha": "2fe632891b668d13354893a9767029943c8c647b",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/35_shinkai.md",
+      "bytes": 3345,
+      "blob_sha": "584b6c653e83651f87885347b2af6e54a2d6b380",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/36_picasso_blue.md",
+      "bytes": 2739,
+      "blob_sha": "fa017a3cb04a4ba54fb13bcfb0ad83eb0abef41a",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/37_rick_morty.md",
+      "bytes": 4654,
+      "blob_sha": "6dccdb9dfbc7dde13a946aa06e29be12d3baee59",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/38_giotto.md",
+      "bytes": 5255,
+      "blob_sha": "53a0568f2ec5fee019ecbde859a036db10a7aa21",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/39_piero.md",
+      "bytes": 3982,
+      "blob_sha": "0c5f6291c195c6b6e99e5a8ae31bda561e98b978",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/40_raphael.md",
+      "bytes": 4671,
+      "blob_sha": "7a546c9f1d06aa9d0fca90b5705688bf9ddbb6c2",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/41_michelangelo.md",
+      "bytes": 4938,
+      "blob_sha": "8517df15c3d0412ad8c8253a5b73b841f1280b6c",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/42_guardi.md",
+      "bytes": 4418,
+      "blob_sha": "015c11990f7887917949f280ca173ef91c5b4d60",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/43_lorenzetti.md",
+      "bytes": 5101,
+      "blob_sha": "9541f2a8fb089f6fb20bb4cefdda7c47d535b1e7",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/44_cortona.md",
+      "bytes": 4892,
+      "blob_sha": "1f3d66ffafce88b428ebd44b97a912bbb86c7741",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/45_renoir.md",
+      "bytes": 4894,
+      "blob_sha": "7f87cc6a77a2bd518c38062bbb016b313d450b6c",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/46_pissarro.md",
+      "bytes": 4609,
+      "blob_sha": "c2fffa92ff4549e781a1f251237b9f0101e990f7",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/47_sisley.md",
+      "bytes": 4586,
+      "blob_sha": "2c227901c701006bab039017cadf65749f2d66a6",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/48_gauguin.md",
+      "bytes": 4445,
+      "blob_sha": "781e1022b40f70558bb4c8663400e41d8e53b678",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/49_chagall.md",
+      "bytes": 3909,
+      "blob_sha": "5a668e8f8917d9079143c85f1ceeef86c41ffff4",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/50_ma_yuan.md",
+      "bytes": 5092,
+      "blob_sha": "d94b1343ee902a58d525486de0cfef9162a1fa45",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/51_persian_miniature.md",
+      "bytes": 4818,
+      "blob_sha": "f70e8334aa1016f7f07f393bfab2c12582fb9192",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/52_south_park.md",
+      "bytes": 4708,
+      "blob_sha": "9e22a52e302522cdacb21718352ab53acb801394",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/53_pixar.md",
+      "bytes": 4545,
+      "blob_sha": "d5c33cee0588ce94959a135a1c5c85e111657ea3",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/55_dunhuang.md",
+      "bytes": 3489,
+      "blob_sha": "d25e3f27c1a49d8bd6f61d11ad30f0d52c79d2ad",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/INDEX.md",
+      "bytes": 13399,
+      "blob_sha": "6d0b8906c24cc334c52cb2be3dc35bf0737499ab",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/_转场_迁移测试.md",
+      "bytes": 7063,
+      "blob_sha": "4f05627ad08f882241adebe304a7b6e7c3d1a616",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/_重做进度.md",
+      "bytes": 4832,
+      "blob_sha": "9ceff0130cd15a79b0ae3e27637cf564a57a7ba3",
+      "category": "style_recipe"
+    },
+    {
+      "path": "references/风格配方/_音轨_艺术史速通.md",
+      "bytes": 11844,
+      "blob_sha": "070a0fe0f88bf1e49beaefd25318a543f2a811b0",
+      "category": "style_recipe"
+    },
+    {
+      "path": "scripts/engine/lib/fonts/LICENSES.md",
+      "bytes": 4498,
+      "blob_sha": "0533deaf8ce621691fbd791c134a4e4bede9154e",
+      "category": "engine_docs"
+    },
+    {
+      "path": "scripts/engine/reference_films/spacex/README.md",
+      "bytes": 2422,
+      "blob_sha": "3a8abdff7eb16dc2f7f8bd670e7a4caf55c84074",
+      "category": "engine_docs"
+    },
+    {
+      "path": "scripts/engine/时代作者规范.md",
+      "bytes": 4719,
+      "blob_sha": "adb4060e051878c0df9360052ca50aca63000eda",
+      "category": "engine_docs"
+    }
+  ]
+}

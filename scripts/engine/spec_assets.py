@@ -10,6 +10,7 @@
 """
 import urllib.parse
 from pathlib import Path
+from clip_camera import camera_errors
 
 FRAME_EXT = ('.png', '.jpg', '.jpeg', '.webp')
 PRESETS = ('neutral', 'bun', 'author')
@@ -41,6 +42,9 @@ def _dir_frames(v, base, what):
 
 def localize(spec, base, allowed):
     """原地改写 spec。base = spec 所在目录；allowed 收集允许服务的绝对路径。"""
+    errors = camera_errors(spec)
+    if errors:
+        raise ValueError('; '.join(errors))
     base = Path(base)
     for q in spec.get('cues', []):
         if q.get('image'):

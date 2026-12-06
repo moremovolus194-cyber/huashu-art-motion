@@ -1,0 +1,54 @@
+{
+  "status": "draft_not_run",
+  "baseline_commit": "8a0d7d72ca65fcce6f8ba82c4a6c8dfe35b8422c",
+  "conditions": {
+    "A": "Original complete instruction and skill files, normally loaded/discovered.",
+    "B": "Minimal root plus task-specific reference allowlist frozen before runs.",
+    "C": "Minimal root only; no extra instruction or reference documents."
+  },
+  "tasks": [
+    {
+      "id": "clip",
+      "basis": "scripts/engine/examples/t2_fullbleed_pulse.json",
+      "prompt": "Create an original 6-second 1920x1080 30 fps parameterized tutorial clip using a supplied neutral UI image and highlight two specified regions. Use the existing renderer and deliver a video, spec and QA output.",
+      "candidate_B": [
+        "references/09-视频动画语法.md",
+        "references/动画语法/t2_keynote_ui.md",
+        "references/镜头语言.md",
+        "references/色板.md"
+      ]
+    },
+    {
+      "id": "style",
+      "basis": "scripts/engine/scenes/28_monet.js",
+      "prompt": "Create an original 6-second Monet-inspired moving outdoor scene, distinct from the repository's sample composition. Render 1920x1080 at 30 fps, with a clear main action and two environmental motion motifs.",
+      "candidate_B": [
+        "references/03-一帧先行四条路线.md",
+        "references/04-纯代码绘制.md",
+        "references/08-风格作者规范.md",
+        "references/15-跨场景风格提炼.md",
+        "references/16-风格演示95分协议.md",
+        "references/风格配方/28_monet.md"
+      ]
+    }
+  ],
+  "repetitions_per_task_condition": 3,
+  "planned_runs": 18,
+  "controls": [
+    "Pin task fixtures, exact minimal root text, B allowlists, runner and judge versions, tool permissions, budgets and hidden probes before execution.",
+    "Use the same enforcement code in all conditions and isolated clean repositories with no shared Git objects/history or remote access; eliminate alternate copies of excluded text and prevent cross-run communication.",
+    "Fresh sessions, randomized run order, equal tool and inference budgets. Record tool calls, actual files read, auto-injected text, tokens and failures.",
+    "Strip condition identifiers, branch names, commit hashes and notes from judge inputs. Keep evaluator and hidden probes inaccessible to the agents."
+  ],
+  "scoring": {
+    "total": 10,
+    "functional_correctness": 4,
+    "hidden_probes": 2,
+    "architecture_and_types": 1,
+    "regression_and_safety": 1,
+    "maintainability": 1,
+    "requirements_completion": 1
+  },
+  "decision": "For each task separately, retain B only if its median exceeds C by at least 2; retain A only if its median exceeds the best eligible smaller condition by at least 2. Severe critical regression disqualifies a condition. If tasks disagree, restrict larger context to the demonstrated task domain. Follow-up file-level ablations are required before claiming individual file value. With n=3, results are exploratory.",
+  "limitations": "No runner, fixtures, frozen B/C manifests, hidden probe implementations or independent judge were executed in this chat. Do not treat the draft as an executed preregistration."
+}
