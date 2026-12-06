@@ -53,7 +53,7 @@ spec, ALLOWED = None, set()
 if a.spec:                                                 # 和 render.py 同一套：本地素材（image / frames / 角色帧库）只服务 spec 里点名的文件
     sp = Path(a.spec).resolve(); spec = json.loads(sp.read_text())
     try: spec_assets.localize(spec, sp.parent, ALLOWED)
-    except FileNotFoundError as e: raise SystemExit(str(e))
+    except (FileNotFoundError, ValueError) as e: raise SystemExit(str(e))
 root = Path(a.project).resolve() if a.project else Path(__file__).resolve().parent / 'engine'
 out = Path(a.out) if a.out else (Path(a.spec).resolve().parent / 'qa' if a.spec else root.parent / 'qa'); out.mkdir(parents=True, exist_ok=True)
 VW, VH = (spec.get('width', 1920), spec.get('height', 1080)) if spec else (1920, 1080)

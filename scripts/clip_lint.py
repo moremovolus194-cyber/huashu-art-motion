@@ -2,14 +2,16 @@
 """参数化片段 spec 校验：渲染前跑一遍，把「写错了不报错只是不生效」的坑提前说出来。
 
 uv run scripts/clip_lint.py spec.json [--strict]
-红灯（退出码 1）：grammar 不存在、cue 类型不是这个语法的、必填字段缺、at 不是数、色板/finish 写错、图片文件不存在、cue 全在时长之外。
-黄灯：表外的字段（多半拼错或放错层级）、camera 写在不生效的位置、开头/结尾空太久、片段 >8 秒、cue 挤在同一帧。
+红灯（退出码 1）：camera 放错层级或取值无效、grammar 不存在、cue 类型不是这个语法的、必填字段缺、at 不是数、色板/finish 写错、图片文件不存在、cue 全在时长之外。
+黄灯：表外的字段（多半拼错或放错层级）、开头/结尾空太久、片段 >8 秒、cue 挤在同一帧。
 --strict：黄灯也算失败。字段表在 engine/clip_schema.json，改语法时同步改。
 """
 import argparse, json, sys
 from pathlib import Path
 
 ENG = Path(__file__).resolve().parent / 'engine'
+sys.path.insert(0, str(ENG))
+from clip_camera import camera_errors
 
 
 def get(o, path):
@@ -25,15 +27,15 @@ def main():
     sp = Path(a.spec).resolve(); red, yel = [], []
     try: spec = json.loads(sp.read_text())
     except Exception as e: sys.exit(f'🔴 JSON 读不了：{e}')
+    red.extend(camera_errors(spec))
     S = json.loads((ENG / 'clip_schema.json').read_text()); C = S['common']
     g = spec.get('grammar'); G = S['grammars'].get(g)
     if not G or not (ENG / 'clips' / f'{g}.js').exists():
         red.append(f'grammar「{g}」不存在。可用：{" / ".join(S["grammars"])}'); report(red, yel, a); return
     for k in spec:
         if k.startswith('_'): continue                      # _note 之类的注释键
-        if k not in C['spec']:
-            hint = '（camera 要写在 data 里：{"data": {"camera": "snap"}}）' if k == 'camera' else ''
-            yel.append(f'spec 顶层的「{k}」不认，会被忽略{hint}')
+        if k not in C['spec'] and k != 'camera':
+            yel.append(f'spec 顶层的「{k}」不认，会被忽略')
     d = spec.get('duration')
     if not isinstance(d, (int, float)) or d <= 0: red.append('duration 要是 >0 的数（秒）'); d = 0
     elif d > 8: yel.append(f'duration={d}s 超过 8s：单个片段撑太久会读成一页 PPT，拆成几镜')
@@ -47,7 +49,6 @@ def main():
             if k not in G['specData']: yel.append(f'spec.data 里的「{k}」不在 {g} 的字段表里（拼错或放错层级？认：{", ".join(G["specData"])}）')
         for need in G.get('specNeeds', []):
             if get(spec, need) in (None, [], {}, ''): red.append(f'{g} 必须有 {need}')
-        if sd.get('camera') not in (None, 'smooth', 'snap'): red.append(f'data.camera 只认 smooth / snap，写的是「{sd.get("camera")}」')
     cues = spec.get('cues') or []
     if not cues: red.append('cues 是空的')
     prev = -1; seen_at = {}
@@ -65,12 +66,11 @@ def main():
         else: inside += 1
         key = round(at, 3); seen_at[key] = seen_at.get(key, 0) + 1
         for k in q:
-            if k not in C['cue']: yel.append(f'{tag}：cue 里的「{k}」不认（认：{", ".join(C["cue"])}）')
+            if k not in C['cue'] and k != 'camera': yel.append(f'{tag}：cue 里的「{k}」不认（认：{", ".join(C["cue"])}）')
         qd = q.get('data') or {}
         if isinstance(qd, dict):
             for k in qd:
-                if k == 'camera': yel.append(f'{tag}：camera 写在 cue 的 data 里不生效，要写在 spec 顶层 data 里')
-                elif k not in G['cueData']: yel.append(f'{tag}：data 里的「{k}」不在 {g}/{kind} 的字段表里（拼错？认：{", ".join(G["cueData"])}）')
+                if k != 'camera' and k not in G['cueData']: yel.append(f'{tag}：data 里的「{k}」不在 {g}/{kind} 的字段表里（拼错？认：{", ".join(G["cueData"])}）')
         for need in (G.get('needs', {}).get(kind) or []):
             ok = any(get(q, n) not in (None, '', [], {}) for n in need.split('|'))
             if not ok: red.append(f'{tag}：缺 {need}')

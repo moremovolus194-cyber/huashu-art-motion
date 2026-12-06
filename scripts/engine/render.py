@@ -40,7 +40,7 @@ spec, ALLOWED = None, set()
 if a.spec:
     sp = Path(a.spec).resolve(); spec = json.loads(sp.read_text())
     try: spec_assets.localize(spec, sp.parent, ALLOWED)   # image / frames / data.character 里的本地路径 → /__file__/<绝对路径>（只服务 spec 里点名的文件）
-    except FileNotFoundError as e: raise SystemExit(str(e))
+    except (FileNotFoundError, ValueError) as e: raise SystemExit(str(e))
     if a.alpha: spec['alpha'] = True
     if a.width or a.height: spec['width'], spec['height'] = a.width or spec.get('width', 1920), a.height or spec.get('height', 1080)
 # 单个参数化片段撑太久会读成一页 PPT（一个版式到底、要点越堆越长）。只警告不报错：管线里有合法的长片段。
